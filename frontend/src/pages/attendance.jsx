@@ -7,7 +7,7 @@ function Attendance() {
   const [error, setError] = useState("");
 
   useEffect(() => {
-    axios.get("http://localhost:5000/api/attendance/risk")
+    axios.get(`${import.meta.env.VITE_API_URL}/api/attendance/risk`)
       .then(response => {
         setRecords(response.data);
         setLoading(false);

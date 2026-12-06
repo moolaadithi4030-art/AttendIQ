@@ -15,7 +15,7 @@ function Recovery() {
 
     try {
       const response = await axios.get(
-        `http://localhost:5000/api/recovery/${studentId}`
+        `${import.meta.env.VITE_API_URL}/api/recovery/${studentId}`
       );
 
       setRecords(response.data);

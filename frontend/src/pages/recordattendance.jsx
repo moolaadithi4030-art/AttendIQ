@@ -23,7 +23,7 @@ function RecordAttendance() {
     const loadOptions = async () => {
       try {
         const response = await axios.get(
-          "http://localhost:5000/api/attendance/options"
+          `${import.meta.env.VITE_API_URL}/api/attendance/options`
         );
 
         setOptions(response.data);
@@ -80,7 +80,7 @@ function RecordAttendance() {
 
     try {
       const response = await axios.post(
-        "http://localhost:5000/api/attendance/record",
+        `${import.meta.env.VITE_API_URL}/api/attendance/record`,
         {
           enrollment_id: Number(form.enrollment_id),
           session_id: Number(form.session_id),

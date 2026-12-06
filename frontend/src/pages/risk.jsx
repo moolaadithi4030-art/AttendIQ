@@ -7,7 +7,7 @@ function Risk() {
   const [error, setError] = useState("");
 
   useEffect(() => {
-    axios.get("http://localhost:5000/api/risk")
+    axios.get(`${import.meta.env.VITE_API_URL}/api/risk`)
       .then(response => {
         setRecords(response.data);
         setLoading(false);
