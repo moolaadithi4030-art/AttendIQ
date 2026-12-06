@@ -49,10 +49,10 @@ function Dashboard() {
 
   useEffect(() => {
     const requests = [
-      axios.get("http://localhost:5000/api/dashboard/stats"),
-      axios.get("http://localhost:5000/api/risk"),
-      axios.get("http://localhost:5000/api/attendance/risk"),
-      axios.get("http://localhost:5000/api/attendance/department-analytics")
+      axios.get(`${import.meta.env.VITE_API_URL}/api/dashboard/stats`),
+      axios.get(`${import.meta.env.VITE_API_URL}/api/risk`),
+      axios.get(`${import.meta.env.VITE_API_URL}/api/attendance/risk`),
+      axios.get(`${import.meta.env.VITE_API_URL}/api/attendance/department-analytics`)
     ];
 
     Promise.allSettled(requests).then(results => {
