@@ -34,7 +34,7 @@ The platform is organized into six core modules—Dashboard, Student Management,
 Getting Started Locally
 
 1. Clone the repository:bash
-git clone https://github.com/moolaadithi4030-art/AttendIQ/tree/main
+git clone https://github.com/moolaadithi4030-art/AttendIQ/tree/master
 
 2. Configure the database:
 Create a PostgreSQL database and add your credentials to a .env file inside the backend folder. (Make sure .env is listed in your .gitignore so your database passwords stay private.)
