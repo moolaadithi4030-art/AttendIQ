@@ -35,7 +35,7 @@ router.get("/stats", async (req, res) => {
         res.json(result.rows[0]);
 
     } catch (error) {
-        console.error("Dashboard error:", error.message);
+        console.error("Dashboard error details:", error);
         res.status(500).json({ error: error.message });
     }
 });
