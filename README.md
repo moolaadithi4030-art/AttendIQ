@@ -3,7 +3,7 @@ SMART ATTENDANCE ANALYTICS AND RISK PREDICTION SYSTEM
 AttendIQ – Turning Attendance Data into Actionable Insights
 
 #ATTENDIQ-LIVE DEMO
-CLICK HERE TO VIEW ATTENDIQ->https://attend-iq-lilac.vercel.app/record
+CLICK HERE TO VIEW ATTENDIQ->https://attend-iq-lilac.vercel.app
 
 AttendIQ is a full-stack attendance management and analytics platform built to help schools and colleges move beyond basic roll calls. Instead of just logging who is present or absent, AttendIQ analyzes attendance patterns to spot students at academic risk early—giving educators the insights they need to step in and support student recovery before it’s too late.
 
