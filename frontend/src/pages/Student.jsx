@@ -24,7 +24,7 @@ function Students() {
   };
 
   const loadStudents = () => {
-    axios.get("http://localhost:5000/api/students")
+    axios.get(`${import.meta.env.VITE_API_URL}/api/students`)
       .then(response => setStudents(response.data))
       .catch(() => setError("Unable to load students."));
   };
@@ -56,7 +56,7 @@ function Students() {
     try {
       if (editingId !== null) {
         await axios.put(
-          `http://localhost:5000/api/students/${editingId}`,
+          `${import.meta.env.VITE_API_URL}/api/students/${editingId}`,
           studentData
         );
 
@@ -64,7 +64,7 @@ function Students() {
         setEditingId(null);
       } else {
         await axios.post(
-          "http://localhost:5000/api/students",
+          `${import.meta.env.VITE_API_URL}/api/students`,
           studentData
         );
 
@@ -122,7 +122,7 @@ function Students() {
 
     try {
       await axios.delete(
-        `http://localhost:5000/api/students/${studentId}`
+        `${import.meta.env.VITE_API_URL}/api/students/${studentId}`
       );
 
       setMessage("Student deactivated successfully!");
